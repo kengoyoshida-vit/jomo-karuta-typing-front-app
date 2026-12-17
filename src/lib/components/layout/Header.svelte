@@ -23,14 +23,6 @@
 						プロフィール
 						<span aria-hidden="true">&rarr;</span>
 					</a>
-				{:else}
-					<a
-						href={resolve('/auth/login')}
-						class="text-xl font-semibold leading-6 text-gray-900 hover:text-gray-600"
-					>
-						ログイン
-						<span aria-hidden="true">&rarr;</span>
-					</a>
 				{/if}
 			</div>
 		</div>
