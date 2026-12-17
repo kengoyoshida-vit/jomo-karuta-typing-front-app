@@ -6,7 +6,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 	const session = await locals.safeGetSession();
 
 	if (!session) {
-		redirect(303, '/auth/login');
+		redirect(303, '/');
 	}
 
 	// Get user profile using raw SQL for now since profiles table is not in database.types

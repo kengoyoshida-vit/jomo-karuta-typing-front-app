@@ -8,7 +8,7 @@
 		const timer = setInterval(() => {
 			countdown--;
 			if (countdown === 0) {
-				window.location.href = '/auth/login';
+				window.location.href = '/';
 			}
 		}, 1000);
 
@@ -38,18 +38,18 @@
 
 		<p class="text-gray-600 mb-6">
 			認証処理中にエラーが発生しました。<br />
-			お手数ですが、もう一度ログインしてください。
+			お手数ですが、トップ画面からやり直してください。
 		</p>
 
 		<p class="text-sm text-gray-500 mb-6">
-			{countdown}秒後にログイン画面にリダイレクトします...
+			{countdown}秒後にトップ画面にリダイレクトします...
 		</p>
 
 		<a
-			href={resolve('/auth/login')}
+			href={resolve('/')}
 			class="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-medium rounded-md hover:bg-blue-700 transition-colors"
 		>
-			ログイン画面に戻る
+			トップ画面に戻る
 		</a>
 	</div>
 </div>

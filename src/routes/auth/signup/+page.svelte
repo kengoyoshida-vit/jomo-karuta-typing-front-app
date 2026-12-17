@@ -1,7 +1,6 @@
 <!-- TODO: email passwordによる登録は一旦非表示 -->
 
 <script lang="ts">
-	import { resolve } from '$app/paths';
 	import type { ActionData } from './$types';
 
 	let { form }: { form: ActionData } = $props();
@@ -200,11 +199,5 @@
 				</button>
 			</form>
 		{/if}
-
-		<div class="mt-6 text-center">
-			<a href={resolve('/auth/login')} class="text-blue-600 hover:text-blue-700 text-sm">
-				既にアカウントをお持ちの方はこちら
-			</a>
-		</div>
 	</div>
 </div>
